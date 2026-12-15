@@ -63,14 +63,6 @@ TwitchViewer is available in two editions:
 
 ---
 
-## Screenshots
-
-| Channels & Drops Dashboard | Web UI & Settings |
-| :---: | :---: |
-| ![Channels and Drops](docs/screenshots/dashboard.png) | ![Settings and Notifications](docs/screenshots/settings.png) |
-
----
-
 ## Community & Support
 
 - **Discord Server**: [Join the community](https://tv-api.duckdns.org/) *(Discord link available on the official website)*
